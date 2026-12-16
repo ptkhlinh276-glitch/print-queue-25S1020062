@@ -1,1 +1,3 @@
-# print-queue-25S1020062
+- Họ và tên: Phạm Thị Khánh Linh
+- MSSV: 25S1020062
+- Lớp: 25102B
