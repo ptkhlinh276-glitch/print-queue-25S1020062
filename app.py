@@ -34,7 +34,16 @@ def in_tiep():
  
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
+    print("In khi hàng đợi trống:", in_tiep())                        # -1
+
     gui_lenh_in("SV01", 15)
     gui_lenh_in("SV02", 20)
-    tong_trang = xem_hang_doi()
-    print("Tổng số trang đang chờ in:", tong_trang)  # 35
+    print("Tổng số trang ban đầu:", xem_hang_doi())                   # 35
+
+    print("In lệnh đầu SV01 (15 * 600):", in_tiep())                  # 9000
+    print("Giấy còn sau lần in 1:", giay_con)                         # 15
+
+    print("In lệnh tiếp SV02 (20 trang > 15 tờ):", in_tiep())         # -1
+    print("Giấy còn giữ nguyên:", giay_con)                           # 15
+    print("Tổng số trang còn chờ giữ nguyên:", xem_hang_doi())        # 20
+    print("SV01 gửi lại sau khi đã in xong:", gui_lenh_in("SV01", 5)) # True
